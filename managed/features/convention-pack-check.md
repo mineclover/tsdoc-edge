@@ -294,8 +294,8 @@ command:
 npm run poc:convention
 ```
 
-The repository build lane uses `ttsc@0.18.4` with TypeScript Native `7.0.2`. The imported graph
-artifact reports `@ttsc/graph@0.18.4` as its producer and uses the sibling built
+The repository build lane uses `ttsc@0.38.4` with TypeScript Native `7.0.2`. The imported graph
+artifact reports `@ttsc/graph@0.38.4` as its producer and uses the sibling built
 `@ttsc-ex/ttsc-graph-router` by default. Its `compilerVersion` is currently unreported, so the PoC
 does not infer compiler provenance from the repository build lane. Set
 `TSDOC_EDGE_GRAPH_ROUTER_MODULE` when the router is installed elsewhere. The command writes a

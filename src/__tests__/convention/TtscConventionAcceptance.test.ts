@@ -65,9 +65,9 @@ describe('TS7 convention acceptance', () => {
 function routerArtifact(rootDir: string) {
   const producer = {
     name: '@ttsc/graph',
-    version: '0.18.4',
+    version: '0.38.4',
     binary: '/workspace/ttscgraph',
-    binaryVersion: 'ttscgraph 0.18.4 (fixture)',
+    binaryVersion: 'ttscgraph 0.38.4 (fixture)',
   };
   return {
     repo: { cwd: rootDir, tsconfig: 'tsconfig.ttsc.json' },

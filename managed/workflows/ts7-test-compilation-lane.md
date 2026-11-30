@@ -44,7 +44,7 @@ test:run        -> Jest -> compiled JavaScript only
 
 | Surface | 현재 상태 | P4.0 판정 |
 | --- | --- | --- |
-| Production build/typecheck | `ttsc@0.18.4` + TypeScript Native `7.0.2` | 유지 |
+| Production build/typecheck | `ttsc@0.38.4` + TypeScript Native `7.0.2` | 유지 |
 | Test source transform | TS7 AOT emit + emitted-JS `babel-jest` mock hoist | 구현 |
 | Test TS7 project | `tsconfig.test.ttsc.json`이 source/test/setup 전체 포함 | 구현 |
 | Runtime Compiler API | source가 `typescript@5`를 직접 import | 이 루프의 비범위 |

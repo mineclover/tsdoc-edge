@@ -198,7 +198,7 @@ describe('TtscSemanticGraphProvider', () => {
                 provenance: {
                   adapter: 'ttsc-graph-router-artifact',
                   producer: '@ttsc/graph',
-                  producerVersion: '0.18.4',
+                  producerVersion: '0.38.4',
                   compilerVersion: null,
                   producerBinary: path.join(rootDir, 'node_modules/.bin/ttscgraph'),
                   routerConfigPath: path.join(rootDir, 'router.config.json'),

@@ -14,7 +14,7 @@ Learn how TSDoc Edge extracts symbols, analyzes relationships, and builds a quer
 
 ## Compiler toolchain
 
-Repository builds, type checks, and watch mode use `ttsc@0.18.4` with the native
+Repository builds, type checks, and watch mode use `ttsc@0.38.4` with the native
 TypeScript `7.0.2` stable compiler:
 
 ```bash
