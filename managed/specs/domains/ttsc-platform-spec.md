@@ -13,7 +13,7 @@ tags:
 
 # [[TtscPlatformSpecification]]
 
-`ttsc`(`0.35.0`), 네이티브 Go TypeScript 컴파일러(`typescript-native` / `tsgo 7.0.2`), `@ttsc/lint`(`0.35.0`), `@ttsc/graph`(`ttsc-graph-router` raw artifact `1.1.0`)가 **독립적으로 소유하는 컴파일·체크·자동수정·플러그인 호스트·원시 컴파일러 그래프 아티팩트 규격**을 정의합니다. 본 명세는 `@microsoft/tsdoc` 표준 어휘([[TSDocStandardSpecification]])나 `tsdoc-edge`의 제품 거버넌스 도메인([[TsdocEdgePlatformSpecification]])과 독립된 컴파일러·정적분석 플랫폼 계층입니다.
+`ttsc`(`0.38.4`), 네이티브 Go TypeScript 컴파일러(`typescript-native` / `tsgo 7.0.2`), `@ttsc/lint`(`0.38.4`), `@ttsc/graph`(`ttsc-graph-router` raw artifact `1.1.0`)가 **독립적으로 소유하는 컴파일·체크·자동수정·플러그인 호스트·원시 컴파일러 그래프 아티팩트 규격**을 정의합니다. 본 명세는 `@microsoft/tsdoc` 표준 어휘([[TSDocStandardSpecification]])나 `tsdoc-edge`의 제품 거버넌스 도메인([[TsdocEdgePlatformSpecification]])과 독립된 컴파일러·정적분석 플랫폼 계층입니다.
 
 ```tsdoc-spec
 {

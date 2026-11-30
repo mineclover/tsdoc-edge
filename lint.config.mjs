@@ -1,5 +1,5 @@
 /**
- * `@ttsc/lint` enforced build & LSP configuration (`0.35.0`).
+ * `@ttsc/lint` enforced build & LSP configuration (`0.38.4`).
  *
  * Auto-discovered by `ttsc` during `npm run build`, `npm run typecheck`,
  * `npm test`, and `ttscserver` editor sessions. All 25 rules (including all 7
