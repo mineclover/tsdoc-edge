@@ -1,5 +1,10 @@
 # TSDoc Edge
 
+> [!WARNING]
+> **Archived / Unmaintained (유지보수 종료 저장소)**
+> 이 저장소(`tsdoc-edge`)는 더 이상 관리되지 않는 아카이브 저장소입니다. 모든 후속 개발과 문서·심볼·SpecGraph 통합 엔진은 Go 네이티브 후속 저장소인 [**`ttsc-doc`**](https://github.com/mineclover/ttsc-doc)에서 진행됩니다.
+> This repository is archived and no longer actively maintained. Active development has moved to the Go-native successor engine [**`ttsc-doc`**](https://github.com/mineclover/ttsc-doc).
+
 **Semantic Convention Governance & SSOT Documentation Connectivity Platform**
 
 TSDoc Edge tracks TypeScript symbols and relationships, binds authored specifications to
@@ -19,7 +24,7 @@ checks.
 
 ## Next-Gen `ttsc-doc` Engine
 
-[`ttsc-doc`](/Users/junwoobang/workflow/ttsc-doc) is the Go-native TypeScript 7 companion and
+[`ttsc-doc`](https://github.com/mineclover/ttsc-doc) is the Go-native TypeScript 7 companion and
 successor engine (`ttsc@0.38.4`) that unifies `tsdoc-edge` and `ttsc-graph-router`. It keeps the
 same checkpoint, backlink, and SpecGraph SSOT while replacing the split stores with a resident
 `ttscgraph serve` NDJSON session for sub-millisecond incremental and cached queries.
